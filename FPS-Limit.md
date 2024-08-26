@@ -14,6 +14,12 @@ In general to understand how PSP games works here some info:
 - Some games got better speed on more skip frames 2~4
 - Some games may have glitch if skip frames enabled, you can only limit 30FPS if possible or use cheats as below
 
+Check video below to see how Quality Reduce can help to reduce GPU load
+
+https://github.com/user-attachments/assets/a2031ed7-7df3-4ea6-b495-bf0327152a59
+
+
+
 ## CHEATS
 - You can limit game FPS using it's cheats
 - Check [this link at PPSSPP forums](https://forums.ppsspp.org/showthread.php?tid=4799) for a lot of options
