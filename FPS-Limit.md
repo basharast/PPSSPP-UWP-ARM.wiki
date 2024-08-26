@@ -16,7 +16,7 @@ In general to understand how PSP games works here some info:
 
 Check video below to see how Quality Reduce can help to reduce GPU load
 
-https://github.com/user-attachments/assets/a2031ed7-7df3-4ea6-b495-bf0327152a59
+https://github.com/user-attachments/assets/8a19c799-c9dd-4aef-99f8-3d8d638becc2
 
 
 
